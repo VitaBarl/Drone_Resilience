@@ -1,0 +1,94 @@
+ATHENA DRONE TWIN LAB — REGIA DELLA PoC 1.0
+2 dicembre 2026
+
+OBIETTIVO DELLA PRESENTAZIONE
+Dimostrare il ciclo evidenza–valutazione–decisione–applicazione–verifica,
+confrontando due evoluzioni dello stesso scenario. Presentare ATHENA come
+supporto decisionale multidominio supervisionato, con una traccia verificabile.
+
+PREPARAZIONE
+Aprire dist/index.html. In caso di connessione instabile usare la copia offline.
+Aprire dist/poc-brief.html per il dossier stampabile in tre pagine.
+Configurazione suggerita: identità di controllo compromessa; territorio
+interconnesso; 6 droni; budget 10; intensità 75%; seed 42; ritardo sensore
+8 tick; condizione critica attiva; verifica indipendente disattivata.
+Nessun dato reale è richiesto. Le decisioni da copione sono marcate scripted.
+
+COPIONE PER CINQUE MINUTI
+
+0:00–0:35 | T+000 | Missione
+Mostrare flotta, sottostazione, impianto idrico e porto.
+Dire: «Confrontiamo due evoluzioni sincronizzate dello stesso scenario:
+la regia senza risposta e il quadro difesa con ATHENA. Il seed e le condizioni
+esterne sono uguali: cambia la risposta.»
+
+0:35–1:10 | T+064 | Attacco
+Seguire ricognizione T10, preparazione T28, consegna T46, sfruttamento T64.
+Dire: «Questi sono eventi del modello. La regia conosce il copione,
+ma la difesa riceve soltanto evidenze disponibili, con ritardo.»
+
+1:10–2:00 | T+080 | Decisione
+Con ritardo predefinito l'allerta arriva a T72; la validazione è disponibile
+8 tick dopo, a T80. Mostrare sorgenti, timestamp e stato stimato.
+Dire: «ATHENA collega processi, domini, layer ed effetti. Il ranking conserva
+i pesi della KB, rispetta i vincoli e sostiene una scelta motivata. Lo score
+non è una probabilità; la confidenza è un dato separato.»
+Se si usa la regia guidata, precisare che la scelta è scripted.
+Se si opera nel laboratorio, approvare una misura con una motivazione.
+
+2:00–2:40 | T+100 | Risposta
+Mostrare attivazione e verifica della misura effettivamente scelta.
+Dire: «La misura entra in effetto dopo un ritardo. Il contenimento non dimostra
+da solo il ripristino dei servizi: osserviamo i residui e verifichiamo gli effetti.»
+Non promettere un esito specifico prima di leggere la traccia.
+
+2:40–3:20 | T+124 | Residui e obiettivi
+Mostrare la fase degli obiettivi e l'eventuale rivalutazione ATHENA.
+Dire: «La qualità delle osservazioni sostiene la verifica degli asset.
+Una risposta insufficiente richiede una nuova valutazione.»
+
+3:20–4:10 | T+145 | Infrastrutture
+La condizione critica esterna si presenta a T130. Mostrare verifica, tolleranze,
+capacità relative e dipendenza energia–acqua.
+Dire: «La sola anomalia del drone non interrompe il servizio. Nel modello,
+servono anche una condizione critica e una verifica non risolta.»
+
+4:10–5:00 | T+300 | Risultati
+Leggere risultati del run, spesa, tempi, criteri e provenienza delle decisioni.
+Esportare il rapporto.
+Dire: «Queste differenze valgono per la configurazione e le ipotesi dichiarate.
+La PoC dimostra un processo eseguibile e tracciabile. Il pilota servirà a
+calibrare dati, tempi, soglie ed effetti con il gestore.»
+
+DOMANDE PREVEDIBILI
+È un digital twin operativo?
+È un twin dimostrativo di scenario: telemetria, ambiente e impatti sono
+sintetici. Un twin operativo richiede ingestione di dati reali e calibrazione.
+
+ATHENA decide e comanda i droni?
+Questa PoC usa la KB e la formula ATHENA per supportare una scelta supervisionata.
+Il mapping è deterministico e configurato. Non presume un'API live, un C2,
+o integrazioni di comando verso droni e impianti.
+
+Perché due schermi?
+Per confrontare lo stesso scenario con e senza risposta. Il quadro attacco
+mostra il riferimento della regia; quello difesa mostra osservazioni ricevute.
+Non sono due operatori collegati a una missione reale.
+
+Come si dimostra il valore?
+Con evidenze temporalmente corrette, sequenza decisionale, vincoli e tracce;
+poi con differenze delle capacità relative e della perdita cumulata dei servizi.
+Il vantaggio può essere assente: va riportato, non interpretato come prova
+di efficacia generale. Non tradurre le percentuali in MW o portate reali.
+
+COSA CONSEGNARE
+- Link privato alla PoC e copia offline.
+- Dossier stampabile (dist/poc-brief.html).
+- Rapporto del run con configurazione, evidenze, decisioni e verifiche.
+- Proposta di pilota: dati, ground truth, metriche concordate e casi di prova.
+
+LIMITI DA PRONUNCIARE
+Parametri non validati sul campo. Nessuna validazione aerodinamica, radio,
+anticollisione o di efficacia operativa. Tempi compressi e convenzionali;
+5 secondi visualizzati per tick. La kill chain è adattata a eventi astratti;
+installazione e C2 non si applicano ai casi GNSS/link.

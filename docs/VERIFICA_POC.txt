@@ -1,0 +1,20 @@
+ATHENA PoC 1.0 — verifica software
+
+node test-engine.cjs
+node test-infrastructure.cjs
+node test-exercise.cjs
+node test-poc.cjs
+
+Esito: PASS. Verificati quattro scenari, ripetibilità, vincoli, gate,
+provenienza e disponibilità delle evidenze, attivazioni, verifiche,
+configurazioni senza perdita nella baseline e risultati parziali.
+
+Verifica browser: percorso PoC, approvazione operatore seguita da scelta
+scripted, consuntivo, esportazione JSON riletta e confrontata, demo GNSS,
+passaggio laboratorio/PoC con configurazione personalizzata, assenza di
+condizione critica riportata non valutabile. Nessun errore console rilevato.
+
+Il rapporto examples/REFERENCE_RUN.json è una run dimostrativa ripetibile,
+con decisioni tutte scripted. Configurazione: POC-1BCD294F
+
+Queste verifiche non validano sensori, dinamica fisica o efficacia sul campo.
